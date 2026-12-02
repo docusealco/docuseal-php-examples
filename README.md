@@ -1,5 +1,7 @@
 # DocuSeal PHP Examples
 
+**For a complete DocuSeal API and Embedding demo app, see the [Laravel demo](https://github.com/docusealco/docuseal-laravel-demo).**
+
 This repository provides practical examples of integrating DocuSeal's document signing capabilities into PHP applications.
 
 ## Simple PHP Application
